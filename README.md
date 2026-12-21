@@ -8,26 +8,26 @@ The project demonstrates practical applications of data analytics, data collecti
 
 🎯 **Project Objectives**
 
--Collect relevant data related to the 2024 Sri Lankan elections.
+*Collect relevant data related to the 2024 Sri Lankan elections.
 *Extract and organize election-related information.
-+Clean and preprocess the collected data.
--Explore election results through data analysis.
+*Clean and preprocess the collected data.
+*Explore election results through data analysis.
 *Present the information in a structured and understandable format.
 
 🔍 **Project Methodology**
 
--Data Collection: Gathering election-related information from the relevant sources.
+*Data Collection: Gathering election-related information from the relevant sources.
 *Data Extraction: Extracting the required information from the collected documents.
-+Data Preprocessing: Cleaning and organizing the extracted information.
+*Data Preprocessing: Cleaning and organizing the extracted information.
 
 📚 **Learning Outcomes**
 
 Through this project, we gained practical experience in:
 
--Working with real-world datasets.
+*Working with real-world datasets.
 *Python-based data collection and processing.
-+Data cleaning and organization.
--Applying data analytics techniques.
+*Data cleaning and organization.
+*Applying data analytics techniques.
 *Collaborating on a group-based project.
 
 📌 **Acknowledgement**
